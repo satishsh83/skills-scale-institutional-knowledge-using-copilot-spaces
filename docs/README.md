@@ -61,6 +61,14 @@ For contributing to process documentation, use the [Add Content to Project Manag
 - **Searching for a Topic**: Use the Core Concepts section for cross-cutting topics like roles and responsibilities
 - **Contributing**: Have feedback or want to improve our processes? Use the issue template linked above
 
+## Getting Help
+
+For questions about specific processes, refer to the relevant documentation section above. If you need clarification or want to propose improvements to our processes, please open an issue using the [Process Documentation Update template](.github/ISSUE_TEMPLATE/add-update-content-to-process-docs.yml).
+
+## Feedback and Contributions
+
+We continuously improve our project management processes based on team feedback. If you have suggestions for enhancing our documentation or processes, please reach out to your Project Manager or open a process documentation issue.
+
 ## Support
 
 Questions about OctoAcme processes? Open an issue using the process documentation template or reach out to your Project Manager.
